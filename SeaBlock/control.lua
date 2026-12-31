@@ -21,6 +21,8 @@ function seablock.create_rock_chest(surface, pos)
     end
   end
 
+  surface.set_tiles( { { position = { 0.5, 0.5 }, name = "sand-4" } } )
+
   if has_items then
     local chest = surface.create_entity({
       name = "sb-rock-chest",
